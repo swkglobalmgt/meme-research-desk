@@ -1,34 +1,35 @@
 {
-  "generated_at": "2026-12-03T15:51+00:00",
+  "generated_at": "2026-12-04T21:28+00:00",
   "strategies": {
     "momentum": {
-      "trades": 117,
-      "win_rate": 0.37606837606837606,
-      "avg_win_usd": 19.721852894545457,
+      "trades": 118,
+      "win_rate": 0.3813559322033898,
+      "avg_win_usd": 19.433112363555555,
       "avg_loss_usd": -26.760039934246574,
-      "net_pnl_usd": -1085.72138784,
-      "mean_return": -0.09279669976923076,
-      "t_stat": -3.947844567537816,
+      "net_pnl_usd": -1078.99285884,
+      "mean_return": -0.09144007273728813,
+      "t_stat": -3.9168914798622314,
       "max_drawdown_usd": 1085.72138784,
       "rugs": 10,
       "big_losses": 2,
       "exit_reasons": {
         "rug": 1,
         "stop_loss": 60,
-        "take_profit": 41,
+        "take_profit": 42,
         "max_hold": 14,
         "unsellable": 1
       },
       "open": 0,
       "signals": {
+        "pending": 1,
         "cancelled": 2,
-        "filled": 117,
-        "rejected_safety": 2929
+        "filled": 118,
+        "rejected_safety": 2949
       },
       "gate_pass": false,
       "gate_fails": [
-        "net P&L after costs is $-1,085.72 (not positive)",
-        "t-stat -3.95 below 2.0"
+        "net P&L after costs is $-1,078.99 (not positive)",
+        "t-stat -3.92 below 2.0"
       ],
       "description": "Safe token already rising: +20% or more over 1h, still up over 5m, more buys than sells."
     },
@@ -54,7 +55,7 @@
       "signals": {
         "cancelled": 1,
         "filled": 33,
-        "rejected_safety": 1930
+        "rejected_safety": 1940
       },
       "gate_pass": false,
       "gate_fails": [
@@ -65,61 +66,61 @@
       "description": "Last 5 minutes traded 3x+ the hour's average pace and price is up 3%+ in those 5 minutes."
     },
     "pullback": {
-      "trades": 41,
-      "win_rate": 0.4146341463414634,
-      "avg_win_usd": 18.37486894117647,
+      "trades": 42,
+      "win_rate": 0.42857142857142855,
+      "avg_win_usd": 18.610486444444447,
       "avg_loss_usd": -25.183384420833335,
-      "net_pnl_usd": -292.0284541,
-      "mean_return": -0.07122645402439025,
-      "t_stat": -2.0330717350451764,
+      "net_pnl_usd": -269.4124701,
+      "mean_return": -0.06414582797619048,
+      "t_stat": -1.8371947931575017,
       "max_drawdown_usd": 292.0284540999999,
       "rugs": 0,
       "big_losses": 0,
       "exit_reasons": {
         "stop_loss": 22,
         "max_hold": 3,
-        "take_profit": 16
+        "take_profit": 17
       },
       "open": 0,
       "signals": {
-        "filled": 41,
-        "rejected_safety": 118
+        "filled": 42,
+        "rejected_safety": 119
       },
       "gate_pass": false,
       "gate_fails": [
-        "only 41 of 100 completed trades",
-        "net P&L after costs is $-292.03 (not positive)",
-        "t-stat -2.03 below 2.0"
+        "only 42 of 100 completed trades",
+        "net P&L after costs is $-269.41 (not positive)",
+        "t-stat -1.84 below 2.0"
       ],
       "description": "Up 50%+ over 6h, then pulled back 10-25% over the last hour, now bouncing over 5m."
     },
     "founder_screen": {
-      "trades": 106,
-      "win_rate": 0.32075471698113206,
-      "avg_win_usd": 14.673758750882353,
+      "trades": 108,
+      "win_rate": 0.3333333333333333,
+      "avg_win_usd": 15.109872820277777,
       "avg_loss_usd": -22.832738688888888,
-      "net_pnl_usd": -1145.04938807,
-      "mean_return": -0.10802352854245283,
-      "t_stat": -5.650339116342832,
+      "net_pnl_usd": -1100.00176407,
+      "mean_return": -0.10185201653240741,
+      "t_stat": -5.288660068848305,
       "max_drawdown_usd": 1153.01150407,
       "rugs": 14,
       "big_losses": 0,
       "exit_reasons": {
         "stop_loss": 56,
-        "take_profit": 22,
+        "take_profit": 24,
         "max_hold": 28
       },
       "open": 0,
       "signals": {
         "pending": 1,
-        "cancelled": 2,
-        "filled": 106,
-        "rejected_safety": 914
+        "cancelled": 3,
+        "filled": 108,
+        "rejected_safety": 920
       },
       "gate_pass": false,
       "gate_fails": [
-        "net P&L after costs is $-1,145.05 (not positive)",
-        "t-stat -5.65 below 2.0"
+        "net P&L after costs is $-1,100.00 (not positive)",
+        "t-stat -5.29 below 2.0"
       ],
       "description": "Founder's DexScreener screen: top 24h gainers with liq >= $25k, 24h txns >= 50, 24h volume >= $10k (safety filters still require $50k liq). Buys the top-ranked names."
     },
@@ -146,53 +147,53 @@
       "description": "Paper-copy fomo traders chosen for consistent REALIZED profit (from public on-chain data). Buy 60s+ after they buy (safety filters still apply); sell when they sell, or at our stop/target/max hold."
     }
   },
-  "weeks_of_data": 4.285714285714286,
+  "weeks_of_data": 4.428571428571429,
   "funnel": {
-    "pools_seen": 50113,
-    "pools_watching": 178,
-    "snapshots": 17256,
-    "safety_checks": 4460,
-    "safety_passed": 233
+    "pools_seen": 50487,
+    "pools_watching": 195,
+    "snapshots": 16191,
+    "safety_checks": 4494,
+    "safety_passed": 237
   },
   "copy": {
     "leaders": [],
     "last_screen": null
   },
   "cost_check": {
-    "n": 5157,
-    "median_quoted": 0.35,
+    "n": 5196,
+    "median_quoted": 0.328,
     "median_model": 3.017,
-    "share_worse": 0.43106457242582896,
-    "trades_bumped": 83
+    "share_worse": 0.4293687451886066,
+    "trades_bumped": 84
   },
   "safety_fail_reasons": [
     [
       "too young (< 1h)",
-      3539
+      3558
     ],
     [
       "liquidity < $50k (or unknown)",
-      2918
+      2936
     ],
     [
       "LP not burned/locked (or unknown)",
-      2703
+      2721
     ],
     [
       "top-10 holders >= 30%",
-      2064
+      2073
     ],
     [
       "selling our size loses > 10%",
-      1220
+      1224
     ],
     [
       "no sell route found",
-      968
+      972
     ],
     [
       "too few sells in last hour",
-      344
+      345
     ],
     [
       "mint authority NOT revoked",
