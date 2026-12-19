@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:06+00:00",
+  "generated_at": "2026-12-19T17:37+00:00",
   "strategies": {
     "momentum": {
       "trades": 127,
@@ -23,7 +23,7 @@
       "signals": {
         "cancelled": 3,
         "filled": 127,
-        "rejected_safety": 3295
+        "rejected_safety": 3351
       },
       "gate_pass": false,
       "gate_fails": [
@@ -54,7 +54,7 @@
       "signals": {
         "cancelled": 1,
         "filled": 35,
-        "rejected_safety": 2106
+        "rejected_safety": 2139
       },
       "gate_pass": false,
       "gate_fails": [
@@ -83,7 +83,7 @@
       "open": 0,
       "signals": {
         "filled": 45,
-        "rejected_safety": 132
+        "rejected_safety": 134
       },
       "gate_pass": false,
       "gate_fails": [
@@ -94,32 +94,31 @@
       "description": "Up 50%+ over 6h, then pulled back 10-25% over the last hour, now bouncing over 5m."
     },
     "founder_screen": {
-      "trades": 151,
-      "win_rate": 0.36423841059602646,
-      "avg_win_usd": 14.394979446909092,
-      "avg_loss_usd": -21.970388945,
-      "net_pnl_usd": -1317.43346914,
-      "mean_return": -0.08724725041192052,
-      "t_stat": -5.374769871011316,
+      "trades": 155,
+      "win_rate": 0.3741935483870968,
+      "avg_win_usd": 14.245568623793103,
+      "avg_loss_usd": -22.068861079587627,
+      "net_pnl_usd": -1314.4365445399999,
+      "mean_return": -0.08480235856903226,
+      "t_stat": -5.279595704905285,
       "max_drawdown_usd": 1334.5560239899996,
-      "rugs": 23,
+      "rugs": 25,
       "big_losses": 0,
       "exit_reasons": {
-        "stop_loss": 71,
-        "take_profit": 34,
-        "max_hold": 46
+        "stop_loss": 72,
+        "take_profit": 36,
+        "max_hold": 47
       },
       "open": 0,
       "signals": {
         "cancelled": 4,
-        "pending": 3,
-        "filled": 151,
-        "rejected_safety": 1009
+        "filled": 155,
+        "rejected_safety": 1029
       },
       "gate_pass": false,
       "gate_fails": [
-        "net P&L after costs is $-1,317.43 (not positive)",
-        "t-stat -5.37 below 2.0"
+        "net P&L after costs is $-1,314.44 (not positive)",
+        "t-stat -5.28 below 2.0"
       ],
       "description": "Founder's DexScreener screen: top 24h gainers with liq >= $25k, 24h txns >= 50, 24h volume >= $10k (safety filters still require $50k liq). Buys the top-ranked names."
     },
@@ -146,53 +145,53 @@
       "description": "Paper-copy fomo traders chosen for consistent REALIZED profit (from public on-chain data). Buy 60s+ after they buy (safety filters still apply); sell when they sell, or at our stop/target/max hold."
     }
   },
-  "weeks_of_data": 6.428571428571429,
+  "weeks_of_data": 6.571428571428571,
   "funnel": {
-    "pools_seen": 56769,
-    "pools_watching": 233,
-    "snapshots": 13377,
-    "safety_checks": 5067,
-    "safety_passed": 293
+    "pools_seen": 57611,
+    "pools_watching": 262,
+    "snapshots": 13676,
+    "safety_checks": 5162,
+    "safety_passed": 294
   },
   "copy": {
     "leaders": [],
     "last_screen": null
   },
   "cost_check": {
-    "n": 5822,
-    "median_quoted": 0.2735,
-    "median_model": 3.019,
-    "share_worse": 0.4204740638955685,
-    "trades_bumped": 98
+    "n": 5921,
+    "median_quoted": 0.24,
+    "median_model": 3.026,
+    "share_worse": 0.41935483870967744,
+    "trades_bumped": 100
   },
   "safety_fail_reasons": [
     [
       "too young (< 1h)",
-      3925
+      3993
     ],
     [
       "liquidity < $50k (or unknown)",
-      3281
+      3361
     ],
     [
       "LP not burned/locked (or unknown)",
-      3082
+      3141
     ],
     [
       "top-10 holders >= 30%",
-      2263
+      2313
     ],
     [
       "selling our size loses > 10%",
-      1342
+      1365
     ],
     [
       "no sell route found",
-      1020
+      1033
     ],
     [
       "too few sells in last hour",
-      357
+      362
     ],
     [
       "mint authority NOT revoked",
@@ -200,7 +199,7 @@
     ],
     [
       "sell tax 100 bps",
-      13
+      14
     ],
     [
       "sell tax 300 bps",
