@@ -1,34 +1,35 @@
 {
-  "generated_at": "2026-12-22T19:54+00:00",
+  "generated_at": "2026-12-23T19:35+00:00",
   "strategies": {
     "momentum": {
-      "trades": 128,
-      "win_rate": 0.375,
+      "trades": 129,
+      "win_rate": 0.37209302325581395,
       "avg_win_usd": 19.258243215833335,
-      "avg_loss_usd": -26.569037265000002,
-      "net_pnl_usd": -1201.12730684,
-      "mean_return": -0.0938380703671875,
-      "t_stat": -4.242544619898765,
-      "max_drawdown_usd": 1222.90320084,
+      "avg_loss_usd": -26.563378903703704,
+      "net_pnl_usd": -1227.23801684,
+      "mean_return": -0.09513472966666667,
+      "t_stat": -4.3273569719712555,
+      "max_drawdown_usd": 1227.2380168399998,
       "rugs": 12,
       "big_losses": 2,
       "exit_reasons": {
         "rug": 1,
-        "stop_loss": 65,
+        "stop_loss": 66,
         "take_profit": 44,
         "max_hold": 17,
         "unsellable": 1
       },
       "open": 0,
       "signals": {
+        "pending": 1,
         "cancelled": 3,
-        "filled": 128,
-        "rejected_safety": 3514
+        "filled": 129,
+        "rejected_safety": 3552
       },
       "gate_pass": false,
       "gate_fails": [
-        "net P&L after costs is $-1,201.13 (not positive)",
-        "t-stat -4.24 below 2.0"
+        "net P&L after costs is $-1,227.24 (not positive)",
+        "t-stat -4.33 below 2.0"
       ],
       "description": "Safe token already rising: +20% or more over 1h, still up over 5m, more buys than sells."
     },
@@ -54,7 +55,7 @@
       "signals": {
         "cancelled": 1,
         "filled": 36,
-        "rejected_safety": 2241
+        "rejected_safety": 2264
       },
       "gate_pass": false,
       "gate_fails": [
@@ -65,62 +66,61 @@
       "description": "Last 5 minutes traded 3x+ the hour's average pace and price is up 3%+ in those 5 minutes."
     },
     "pullback": {
-      "trades": 46,
-      "win_rate": 0.41304347826086957,
-      "avg_win_usd": 18.81318242105263,
+      "trades": 47,
+      "win_rate": 0.425531914893617,
+      "avg_win_usd": 18.69430705,
       "avg_loss_usd": -25.87039318888889,
-      "net_pnl_usd": -341.0501501,
-      "mean_return": -0.07414133836956523,
-      "t_stat": -2.1920262963547064,
+      "net_pnl_usd": -324.6144751,
+      "mean_return": -0.06906691117021277,
+      "t_stat": -2.0627768944635534,
       "max_drawdown_usd": 341.0501500999999,
       "rugs": 1,
       "big_losses": 0,
       "exit_reasons": {
         "stop_loss": 25,
         "max_hold": 3,
-        "take_profit": 18
+        "take_profit": 19
       },
       "open": 0,
       "signals": {
-        "pending": 1,
-        "filled": 46,
-        "rejected_safety": 142
+        "filled": 47,
+        "rejected_safety": 145
       },
       "gate_pass": false,
       "gate_fails": [
-        "only 46 of 100 completed trades",
-        "net P&L after costs is $-341.05 (not positive)",
-        "t-stat -2.19 below 2.0"
+        "only 47 of 100 completed trades",
+        "net P&L after costs is $-324.61 (not positive)",
+        "t-stat -2.06 below 2.0"
       ],
       "description": "Up 50%+ over 6h, then pulled back 10-25% over the last hour, now bouncing over 5m."
     },
     "founder_screen": {
-      "trades": 162,
-      "win_rate": 0.3888888888888889,
-      "avg_win_usd": 14.871824907619047,
+      "trades": 163,
+      "win_rate": 0.39263803680981596,
+      "avg_win_usd": 14.8962600653125,
       "avg_loss_usd": -21.649259513838384,
-      "net_pnl_usd": -1206.35172269,
-      "mean_return": -0.07446615660925926,
-      "t_stat": -4.674022596588177,
+      "net_pnl_usd": -1189.91604769,
+      "mean_return": -0.07300098546441719,
+      "t_stat": -4.590817625832668,
       "max_drawdown_usd": 1334.5560239899996,
       "rugs": 25,
       "big_losses": 0,
       "exit_reasons": {
         "stop_loss": 72,
-        "take_profit": 41,
+        "take_profit": 42,
         "max_hold": 49
       },
       "open": 0,
       "signals": {
         "pending": 1,
         "cancelled": 4,
-        "filled": 162,
-        "rejected_safety": 1085
+        "filled": 163,
+        "rejected_safety": 1101
       },
       "gate_pass": false,
       "gate_fails": [
-        "net P&L after costs is $-1,206.35 (not positive)",
-        "t-stat -4.67 below 2.0"
+        "net P&L after costs is $-1,189.92 (not positive)",
+        "t-stat -4.59 below 2.0"
       ],
       "description": "Founder's DexScreener screen: top 24h gainers with liq >= $25k, 24h txns >= 50, 24h volume >= $10k (safety filters still require $50k liq). Buys the top-ranked names."
     },
@@ -147,53 +147,53 @@
       "description": "Paper-copy fomo traders chosen for consistent REALIZED profit (from public on-chain data). Buy 60s+ after they buy (safety filters still apply); sell when they sell, or at our stop/target/max hold."
     }
   },
-  "weeks_of_data": 7.0,
+  "weeks_of_data": 7.142857142857143,
   "funnel": {
-    "pools_seen": 60280,
-    "pools_watching": 239,
-    "snapshots": 14751,
-    "safety_checks": 5443,
-    "safety_passed": 303
+    "pools_seen": 60971,
+    "pools_watching": 215,
+    "snapshots": 15232,
+    "safety_checks": 5508,
+    "safety_passed": 306
   },
   "copy": {
     "leaders": [],
     "last_screen": null
   },
   "cost_check": {
-    "n": 6242,
-    "median_quoted": 0.2245,
-    "median_model": 3.035,
-    "share_worse": 0.4178148029477731,
-    "trades_bumped": 105
+    "n": 6317,
+    "median_quoted": 0.221,
+    "median_model": 3.038,
+    "share_worse": 0.4177615956941586,
+    "trades_bumped": 108
   },
   "safety_fail_reasons": [
     [
       "too young (< 1h)",
-      4170
+      4204
     ],
     [
       "liquidity < $50k (or unknown)",
-      3564
+      3601
     ],
     [
       "LP not burned/locked (or unknown)",
-      3301
+      3334
     ],
     [
       "top-10 holders >= 30%",
-      2448
+      2478
     ],
     [
       "selling our size loses > 10%",
-      1446
+      1463
     ],
     [
       "no sell route found",
-      1053
+      1061
     ],
     [
       "too few sells in last hour",
-      376
+      387
     ],
     [
       "mint authority NOT revoked",
