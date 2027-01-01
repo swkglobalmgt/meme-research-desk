@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:31+00:00",
+  "generated_at": "2027-01-01T20:51+00:00",
   "strategies": {
     "momentum": {
       "trades": 136,
@@ -23,7 +23,7 @@
       "signals": {
         "cancelled": 3,
         "filled": 136,
-        "rejected_safety": 3842
+        "rejected_safety": 3863
       },
       "gate_pass": false,
       "gate_fails": [
@@ -54,7 +54,7 @@
       "signals": {
         "cancelled": 1,
         "filled": 38,
-        "rejected_safety": 2430
+        "rejected_safety": 2447
       },
       "gate_pass": false,
       "gate_fails": [
@@ -83,7 +83,7 @@
       "open": 0,
       "signals": {
         "filled": 48,
-        "rejected_safety": 152
+        "rejected_safety": 153
       },
       "gate_pass": false,
       "gate_fails": [
@@ -94,32 +94,31 @@
       "description": "Up 50%+ over 6h, then pulled back 10-25% over the last hour, now bouncing over 5m."
     },
     "founder_screen": {
-      "trades": 180,
-      "win_rate": 0.40555555555555556,
-      "avg_win_usd": 14.793449835342464,
-      "avg_loss_usd": -21.878477036168224,
-      "net_pnl_usd": -1261.07520489,
-      "mean_return": -0.07005973469277778,
-      "t_stat": -4.617521838592325,
+      "trades": 183,
+      "win_rate": 0.40437158469945356,
+      "avg_win_usd": 14.620185461891891,
+      "avg_loss_usd": -21.95069949422018,
+      "net_pnl_usd": -1310.73252069,
+      "mean_return": -0.07162472898196721,
+      "t_stat": -4.774349100329834,
       "max_drawdown_usd": 1334.5560239899996,
       "rugs": 26,
       "big_losses": 0,
       "exit_reasons": {
-        "stop_loss": 79,
+        "stop_loss": 81,
         "take_profit": 48,
-        "max_hold": 53
+        "max_hold": 54
       },
       "open": 0,
       "signals": {
-        "pending": 1,
         "cancelled": 4,
-        "filled": 180,
-        "rejected_safety": 1233
+        "filled": 183,
+        "rejected_safety": 1246
       },
       "gate_pass": false,
       "gate_fails": [
-        "net P&L after costs is $-1,261.08 (not positive)",
-        "t-stat -4.62 below 2.0"
+        "net P&L after costs is $-1,310.73 (not positive)",
+        "t-stat -4.77 below 2.0"
       ],
       "description": "Founder's DexScreener screen: top 24h gainers with liq >= $25k, 24h txns >= 50, 24h volume >= $10k (safety filters still require $50k liq). Buys the top-ranked names."
     },
@@ -146,53 +145,53 @@
       "description": "Paper-copy fomo traders chosen for consistent REALIZED profit (from public on-chain data). Buy 60s+ after they buy (safety filters still apply); sell when they sell, or at our stop/target/max hold."
     }
   },
-  "weeks_of_data": 8.285714285714286,
+  "weeks_of_data": 8.428571428571429,
   "funnel": {
-    "pools_seen": 66480,
-    "pools_watching": 201,
-    "snapshots": 17837,
-    "safety_checks": 6026,
-    "safety_passed": 328
+    "pools_seen": 67250,
+    "pools_watching": 198,
+    "snapshots": 18219,
+    "safety_checks": 6073,
+    "safety_passed": 330
   },
   "copy": {
     "leaders": [],
     "last_screen": null
   },
   "cost_check": {
-    "n": 6902,
-    "median_quoted": 0.183,
-    "median_model": 3.042,
-    "share_worse": 0.41524195885250653,
-    "trades_bumped": 115
+    "n": 6955,
+    "median_quoted": 0.195,
+    "median_model": 3.043,
+    "share_worse": 0.4156721782890007,
+    "trades_bumped": 116
   },
   "safety_fail_reasons": [
     [
       "too young (< 1h)",
-      4519
+      4547
     ],
     [
       "liquidity < $50k (or unknown)",
-      3926
+      3956
     ],
     [
       "LP not burned/locked (or unknown)",
-      3612
+      3634
     ],
     [
       "top-10 holders >= 30%",
-      2695
+      2720
     ],
     [
       "selling our size loses > 10%",
-      1597
+      1612
     ],
     [
       "no sell route found",
-      1097
+      1098
     ],
     [
       "too few sells in last hour",
-      428
+      430
     ],
     [
       "mint authority NOT revoked",
